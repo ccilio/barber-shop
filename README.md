@@ -288,7 +288,7 @@ O barbeiro de demonstração atende de terça a sábado, das 09h às 19h, com in
 
 ## Roadmap
 
-- [ ] Testes unitários automatizados para o motor de disponibilidade (`lib/scheduling.ts`)
+- [X] Testes unitários automatizados para o motor de disponibilidade (`lib/scheduling.ts`)
 - [ ] Deploy em produção na Vercel
 - [ ] Edição de expediente e bloqueio de folgas pelo painel do barbeiro
 - [ ] Validação de alinhamento à grade de 30 minutos no back-end
