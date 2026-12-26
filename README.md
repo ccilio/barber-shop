@@ -300,8 +300,8 @@ O barbeiro de demonstração atende de terça a sábado, das 09h às 19h, com in
 **Gabriel Cecilio**
 
 - GitHub: [@ccilio](https://github.com/ccilio)
-- LinkedIn: [seu-perfil](https://www.linkedin.com/in/SEU-PERFIL)
-- E-mail: `seu-email@exemplo.com`
+- LinkedIn: [seu-perfil](https://www.linkedin.com/in/gabriel-cecilio-bb938035b)
+- E-mail: `gabrielceciliomenezes@gmail.com`
 
 ## Licença
 
