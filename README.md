@@ -1,4 +1,4 @@
-# BarberSchedule
+# Barber Shop
 
 Sistema full-stack de agendamento online para barbearias, com fluxo de reserva em tempo real para clientes e painel de gestão para barbeiros e administradores.
 
