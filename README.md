@@ -28,18 +28,21 @@ O projeto resolve um problema real de agenda em barbearias: calcular horários d
 
 ## Preview
 
-**Deploy:** _em breve_ <!-- Substitua por: [Acessar a aplicação](https://SEU-PROJETO.vercel.app) -->
+**Deploy:** _em breve_
 
-| Home | Agendamento | Painel do Barbeiro |
+| Home | Agendamento | Login |
 | :---: | :---: | :---: |
-| _print em breve_ | _print em breve_ | _print em breve_ |
+| ![Página inicial](docs/screenshots/home.png) | ![Tela de agendamento](docs/screenshots/agendar.png) | ![Tela de login](docs/screenshots/login.png) |
 
-<!--
-Salve os prints em docs/screenshots/ e substitua cada "_print em breve_" por:
-![Home](docs/screenshots/home.png)
-![Agendamento](docs/screenshots/agendar.png)
-![Painel do Barbeiro](docs/screenshots/barbeiro.png)
--->
+### Mais telas da aplicação
+
+| Tela | Prévia |
+| :--- | :---: |
+| Página inicial com serviços | ![Home com serviços](docs/screenshots/home-servicos.png) |
+| Data sem horários disponíveis | ![Agendamento sem horários](docs/screenshots/agendar-sem-horarios.png) |
+| Seleção de horário | ![Horários disponíveis](docs/screenshots/agendar-horarios.png) |
+| Confirmação do agendamento | ![Agendamento confirmado](docs/screenshots/confirmacao.png) |
+| Meus agendamentos | ![Lista de agendamentos](docs/screenshots/meus-agendamentos.png) |
 
 ## Funcionalidades
 

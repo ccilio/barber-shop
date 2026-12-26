@@ -72,7 +72,7 @@ async function main() {
     {
       id: "service-barba",
       name: "Barba Completa",
-      description: "Modelagem com navalha, toalha quente e balm.",
+      description: "Modelagem completa com toalha quente e finalização.",
       priceInCents: 3500,
       durationMinutes: 30,
     },
@@ -88,7 +88,12 @@ async function main() {
   for (const service of services) {
     await prisma.service.upsert({
       where: { id: service.id },
-      update: {},
+      update: {
+        name: service.name,
+        description: service.description,
+        priceInCents: service.priceInCents,
+        durationMinutes: service.durationMinutes,
+      },
       create: service,
     });
   }
